@@ -4,7 +4,7 @@
 
 {
     "name": "UoM Category Active",
-    "version": "18.0.1.0.0",
+    "version": "19.0.1.0.0",
     "category": "Product",
     "summary": "Add option to archive UoM categories",
     "author": "PESOL, Odoo Community Association (OCA)",
