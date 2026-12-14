@@ -104,6 +104,7 @@ class TestProductMainSupplierInfo(BaseCommon):
 
     def test_main_seller_3(self):
         """ "Case 3: the sellers have different start/end dates."""
+        self.env.user.tz = "Pacific/Kiritimati"
         today = fields.Date.today()
         tomorrow = fields.Date.add(today, days=1)
         yesterday = fields.Date.subtract(today, days=1)
